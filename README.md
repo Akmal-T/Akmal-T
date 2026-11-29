@@ -2,7 +2,7 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:0EA5E9&height=220&section=header&text=MUHAMMAD%20AKMAL%20FADHILAH&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20STUDENT%20%7C%20EXPLORING%20ACROSS%20STACKS&descSize=14&descAlignY=59&animation=fadeIn" alt="Profile header" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Exploring+different+stacks%2C+not+just+one+niche;Building+3D+games+with+Godot+4;Writing+multiplayer+backends+in+Node.js;Shipping+Android+apps+%26+Python+desktop+tools" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=650&lines=Exploring+different+stacks%2C+not+just+one+niche;Building+3D+games+with+Godot+4;Writing+multiplayer+backends+in+Node.js;Shipping+Android+apps+%26+Python+desktop+tools" alt="Typing introduction" />
 
   <p>
     <a href="mailto:muhammadakmal.fadhilah@gmail.com">
