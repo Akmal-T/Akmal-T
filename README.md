@@ -59,6 +59,11 @@ Most of my repositories start from curiosity about how something works under the
         <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot 4.7" />
         <img src="https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="GDScript" />
       </p>
+      <details>
+        <summary>Technical highlights</summary>
+        <p>Procedural room layout, OmniLight3D interior lighting, Blade Wave projectile, and Inspector-exposed dungeon parameters.</p>
+      </details>
+      <br />
       <a href="https://github.com/Akmal-T/DungeonCrawler3D">↗ View Repository</a>
     </td>
     <td width="50%" valign="top">
@@ -69,6 +74,11 @@ Most of my repositories start from curiosity about how something works under the
         <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       </p>
+      <details>
+        <summary>Technical highlights</summary>
+        <p>Authoritative game state, poker hand evaluation, side-pot calculation, and Dockerized WebSocket server.</p>
+      </details>
+      <br />
       <a href="https://github.com/Akmal-T/balatro-server">↗ View Repository</a>
     </td>
   </tr>
@@ -80,6 +90,11 @@ Most of my repositories start from curiosity about how something works under the
         <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
         <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
       </p>
+      <details>
+        <summary>Technical highlights</summary>
+        <p>DummyJSON recipes API, difficulty filter tags, persistent bookmarks via AsyncStorage, and custom splash screen.</p>
+      </details>
+      <br />
       <a href="https://github.com/Akmal-T/racik">↗ Repository</a> · <a href="https://github.com/Akmal-T/racik/releases/tag/v1.0.0">⬇ APK</a>
     </td>
     <td width="50%" valign="top">
@@ -89,6 +104,11 @@ Most of my repositories start from curiosity about how something works under the
         <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
         <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
       </p>
+      <details>
+        <summary>Technical highlights</summary>
+        <p>DummyJSON product catalog, category filter, price sorting, swipeable photo gallery, and persistent favorites.</p>
+      </details>
+      <br />
       <a href="https://github.com/Akmal-T/etalase">↗ Repository</a> · <a href="https://github.com/Akmal-T/etalase/releases/tag/v1.0.0">⬇ APK</a>
     </td>
   </tr>
@@ -101,6 +121,11 @@ Most of my repositories start from curiosity about how something works under the
         <img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt5" />
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       </p>
+      <details>
+        <summary>Technical highlights</summary>
+        <p>Multi-page QStackedWidget desktop UI covering projects, workers, schedules, progress, and customers backed by MySQL.</p>
+      </details>
+      <br />
       <a href="https://github.com/Akmal-T/construction-manager">↗ View Repository</a>
     </td>
   </tr>
@@ -111,6 +136,12 @@ Most of my repositories start from curiosity about how something works under the
 ## 📊 GitHub Overview
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akmal-T/Akmal-T/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akmal-T/Akmal-T/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Akmal-T/Akmal-T/output/github-contribution-grid-snake.svg" />
+  </picture>
+  <br /><br />
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Akmal-T&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Akmal's GitHub statistics" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akmal-T&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
   <br />
