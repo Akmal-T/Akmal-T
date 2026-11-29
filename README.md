@@ -1,15 +1,12 @@
 <!-- ==================== PROFILE HEADER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:0EA5E9&height=220&section=header&text=MUHAMMAD%20AKMAL%20FADHILAH&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20STUDENT%20%7C%20DEVELOPER&descSize=14&descAlignY=59&animation=fadeIn" alt="Profile header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:0EA5E9&height=220&section=header&text=MUHAMMAD%20AKMAL%20FADHILAH&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20STUDENT%20%7C%20EXPLORING%20ACROSS%20STACKS&descSize=14&descAlignY=59&animation=fadeIn" alt="Profile header" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+games+with+Godot+4;Creating+multiplayer+backends+with+Node.js;Developing+Android+apps+with+React+Native;Crafting+desktop+tools+with+Python" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Exploring+different+stacks%2C+not+just+one+niche;Building+3D+games+with+Godot+4;Writing+multiplayer+backends+in+Node.js;Shipping+Android+apps+%26+Python+desktop+tools" alt="Typing introduction" />
 
   <p>
     <a href="mailto:muhammadakmal.fadhilah@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact%20Me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/Akmal-T">
-      <img src="https://img.shields.io/badge/GitHub-Akmal--T-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
   </p>
 </div>
@@ -18,14 +15,9 @@
 
 ## 👾 About Me
 
-Hi! I'm **Muhammad Akmal Fadhilah**, a software engineering student who enjoys turning ideas into interactive digital products.
+Hi, I'm **Muhammad Akmal Fadhilah**. I use GitHub as a sandbox to try different technologies rather than sticking to one or two niches.
 
-My projects span **game development**, **multiplayer backend systems**, **Android applications**, and **desktop software**. I like exploring how different technologies work together to create useful and engaging experiences.
-
-- 🎮 **Game Development:** Building 3D games and gameplay systems with Godot 4.
-- 🌐 **Backend Development:** Working with Node.js, WebSocket, and Docker for multiplayer systems.
-- 📱 **Mobile Development:** Creating Android applications with React Native and Expo.
-- 🖥️ **Desktop Development:** Building Python desktop tools with PyQt5 and MySQL.
+Most of my repositories start from curiosity about how something works under the hood. One week that means building 3D dungeon generation in Godot 4, the next it's writing an authoritative WebSocket game server in Node.js, shipping an Android app with React Native, or putting together a PyQt5 desktop tool.
 
 ---
 
@@ -62,7 +54,7 @@ My projects span **game development**, **multiplayer backend systems**, **Androi
   <tr>
     <td width="50%" valign="top">
       <h3>🎮 DungeonCrawler3D</h3>
-      <p>A 3D roguelike dungeon crawler featuring procedural rooms, combat, and upgrade selection.</p>
+      <p>3D roguelike prototype in Godot 4.7 exploring procedural room generation, combat, and upgrade selection.</p>
       <p>
         <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot 4.7" />
         <img src="https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="GDScript" />
@@ -71,7 +63,7 @@ My projects span **game development**, **multiplayer backend systems**, **Androi
     </td>
     <td width="50%" valign="top">
       <h3>🌐 balatro-server</h3>
-      <p>An authoritative multiplayer server for Balatro Classic Modes, including Texas Hold'em and Blackjack.</p>
+      <p>Authoritative WebSocket multiplayer server for Balatro Classic Modes (Texas Hold'em, Blackjack), containerized with Docker.</p>
       <p>
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
         <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket" />
@@ -83,7 +75,7 @@ My projects span **game development**, **multiplayer backend systems**, **Androi
   <tr>
     <td width="50%" valign="top">
       <h3>🍳 Racik</h3>
-      <p>An Android recipe catalog app with search, difficulty filters, and local bookmarks.</p>
+      <p>Android recipe catalog app built with React Native and Expo, featuring search, difficulty filters, and local bookmarks.</p>
       <p>
         <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
         <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
@@ -92,7 +84,7 @@ My projects span **game development**, **multiplayer backend systems**, **Androi
     </td>
     <td width="50%" valign="top">
       <h3>🛍️ Etalase</h3>
-      <p>An Android product catalog app with category filters, price sorting, and favorites.</p>
+      <p>Android product catalog app built with React Native and Expo, with category filters, price sorting, and favorites.</p>
       <p>
         <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
         <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
@@ -103,7 +95,7 @@ My projects span **game development**, **multiplayer backend systems**, **Androi
   <tr>
     <td colspan="2" valign="top">
       <h3>🏗️ Construction Manager</h3>
-      <p>A desktop construction management application for managing projects, workers, schedules, and progress.</p>
+      <p>Desktop construction management app built with Python, PyQt5, and MySQL for tracking projects, workers, schedules, and progress.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt5" />
@@ -129,7 +121,7 @@ My projects span **game development**, **multiplayer backend systems**, **Androi
 
 ## 🤝 Let's Connect
 
-Have an interesting idea, a project to build, or just want to talk about technology? Feel free to reach out!
+Open to collaborating on experiments, game prototypes, backend tooling, or anything outside my usual stack.
 
 <div align="center">
   <a href="mailto:muhammadakmal.fadhilah@gmail.com">
@@ -139,5 +131,5 @@ Have an interesting idea, a project to build, or just want to talk about technol
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0EA5E9&height=120&section=footer" alt="Decorative footer" />
-  <sub>✨ Thanks for visiting my profile. Keep building, keep learning!</sub>
+  <sub>Thanks for stopping by.</sub>
 </div>
